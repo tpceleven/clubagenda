@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clubagenda · TC eleveN</title>
+<meta name="description" content="Alle activiteiten van TC eleveN: tennis, padel, events en jeugd.">
+<style>
+  :root {
+    --navy: #17284a; --navy-2: #22365f; --gold: #c1a01d; --bg: #f6f7f9; --card: #fff;
+    --line: #e3e6ec; --text: #1c2333; --muted: #5b6478;
+    --tennis-bg: #e6f3e8; --tennis: #2f6b3a; --padel-bg: #e4eefb; --padel: #2b5a9b;
+    --events-bg: #fbe8e8; --events: #a32a2a; --jeugd-bg: #fdf0db; --jeugd: #93600f;
+    --andere-bg: #eef0f4; --andere: #4a5263;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text); background: var(--bg); line-height: 1.45; }
+  a { color: var(--navy-2); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  header.hero { background: var(--navy); color: #fff; padding: 40px 0 36px; }
+  .hero .kicker { color: var(--gold); font-weight: 700; letter-spacing: .12em; font-size: 12px; text-transform: uppercase; }
+  .hero h1 { font-size: clamp(34px, 6vw, 56px); margin: 6px 0 6px; letter-spacing: -.02em; }
+  .hero p { margin: 0; opacity: .85; }
+  section { margin: 28px 0; }
+  .upcoming { background: #e9f1fb; border: 1px solid #d5e2f3; border-radius: 14px; padding: 18px; }
+  .upcoming h2, .list-head h2 { margin: 0 0 14px; font-size: 24px; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .card h3 { margin: 6px 0 4px; font-size: 18px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 2px 0; }
+  .desc { font-size: 14px; margin: 6px 0 2px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+  .tag { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; }
+  .t-Tennis { background: var(--tennis-bg); color: var(--tennis); }
+  .t-Padel { background: var(--padel-bg); color: var(--padel); }
+  .t-Events { background: var(--events-bg); color: var(--events); }
+  .t-Jeugd { background: var(--jeugd-bg); color: var(--jeugd); }
+  .t-Andere { background: var(--andere-bg); color: var(--andere); }
+  .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .controls input[type=search] { flex: 1 1 260px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; font-size: 15px; }
+  button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 8px 14px; }
+  button.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .filters button { font-weight: 600; }
+  .past { font-size: 14px; color: var(--muted); display: flex; align-items: center; gap: 6px; margin-bottom: 16px; }
+  .empty { color: var(--muted); padding: 20px 0; }
+  /* calendar */
+  .cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .cal-head h3 { margin: 0; font-size: 20px; text-transform: capitalize; }
+  .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+  .cal .dow { font-size: 12px; font-weight: 700; color: var(--muted); text-align: center; padding: 4px 0; }
+  .cal .day { background: #fff; border: 1px solid var(--line); border-radius: 8px; min-height: 92px; padding: 4px 5px; font-size: 12px; }
+  .cal .day.out { background: transparent; border-color: transparent; }
+  .cal .day.today { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }
+  .cal .num { font-weight: 700; color: var(--muted); }
+  .cal .ev { display: block; margin-top: 3px; padding: 2px 5px; border-radius: 5px; font-weight: 600; line-height: 1.25; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border: 0; width: 100%; text-align: left; font-size: 11px; }
+  dialog { border: 0; border-radius: 14px; max-width: 420px; width: 92vw; padding: 0; }
+  dialog .card { border: 0; }
+  dialog .close { float: right; }
+  footer { color: var(--muted); font-size: 13px; padding: 20px 0 40px; }
+  @media (max-width: 640px) {
+    .cal .day { min-height: 60px; }
+    .cal .ev { font-size: 0; height: 6px; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Tennis &amp; Padel · Deinze</div>
+    <h1>Clubagenda</h1>
+    <p>Bekijk de activiteiten van TC eleveN.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="upcoming" aria-labelledby="up-h">
+    <h2 id="up-h">Eerstvolgende activiteiten</h2>
+    <div class="grid" id="upcoming"></div>
+  </section>
+
+  <section aria-labelledby="list-h">
+    <div class="list-head"><h2 id="list-h">Activiteiten</h2></div>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Zoek een activiteit…" aria-label="Zoek een activiteit">
+      <button id="v-list" class="on" type="button">Lijst</button>
+      <button id="v-cal" type="button">Kalender</button>
+    </div>
+    <div class="filters" id="filters"></div>
+    <label class="past"><input type="checkbox" id="past"> Toon ook afgelopen activiteiten</label>
+    <div id="view"></div>
+  </section>
+</main>
+
+<dialog id="dlg"><div class="card" id="dlg-body"></div></dialog>
+
+<footer class="wrap">TC eleveN · Oever 3, 9850 Deinze · <a href="https://tceleven.be">tceleven.be</a></footer>
+
+<script>
+const CATS = ['Tennis', 'Padel', 'Events', 'Jeugd', 'Andere'];
+const state = { all: [], q: '', cat: 'Alles', past: false, view: 'list', month: null };
+const today = new Date(); today.setHours(0,0,0,0);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const d = s => { const [y,m,dd] = s.split('-').map(Number); return new Date(y, m-1, dd); };
+const fmt = dt => dt.toLocaleDateString('nl-BE', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+const cats = a => (a.categories && a.categories.length ? a.categories : (a.category ? [a.category] : ['Andere'])).map(c => CATS.includes(c) ? c : 'Andere');
+const endOf = a => d(a.endDate || a.date);
+const isUrl = s => /^https?:\/\//i.test(s || '');
+const isMail = s => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s || '');
+
+function when(a) {
+  const s = d(a.date), e = endOf(a);
+  let t = fmt(s);
+  if (e > s) t += ' t/m ' + fmt(e);
+  if (a.time) t += ' · ' + esc(a.time).replace(':', ':') + ' u';
+  return t;
+}
+
+function card(a) {
+  const where = [a.location, a.audience].filter(Boolean).map(esc).join(' · ');
+  const contact = a.contact ? (isMail(a.contact) ? `<a href="mailto:${esc(a.contact)}">${esc(a.contact)}</a>` : esc(a.contact)) : '';
+  return `<article class="card">
+    <div class="tags">${cats(a).map(c => `<span class="tag t-${c}">${c}</span>`).join('')}</div>
+    <h3>${esc(a.name)}</h3>
+    <p class="meta">${when(a)}</p>
+    ${where ? `<p class="meta">${where}</p>` : ''}
+    ${a.description ? `<p class="desc">${esc(a.description)}</p>` : ''}
+    ${contact ? `<p class="meta">Contact · ${contact}</p>` : ''}
+    ${isUrl(a.link) ? `<p class="meta"><a href="${esc(a.link)}" target="_blank" rel="noopener">Meer informatie</a></p>` : ''}
+  </article>`;
+}
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  return state.all.filter(a => {
+    if (!state.past && endOf(a) < today) return false;
+    if (state.cat !== 'Alles' && !cats(a).includes(state.cat)) return false;
+    if (q && ![a.name, a.description, a.location, a.audience, a.contact].join(' ').toLowerCase().includes(q)) return false;
+    return true;
+  });
+}
+
+function renderUpcoming() {
+  const up = state.all.filter(a => endOf(a) >= today).slice(0, 3);
+  document.getElementById('upcoming').innerHTML = up.length ? up.map(card).join('') : '<p class="empty">Geen geplande activiteiten.</p>';
+}
+
+function renderFilters() {
+  document.getElementById('filters').innerHTML = ['Alles', ...CATS].map(c =>
+    `<button type="button" class="${state.cat === c ? 'on' : ''} ${c !== 'Alles' ? 't-' + c : ''}" data-cat="${c}">${c}</button>`).join('');
+}
+
+function renderList() {
+  const items = filtered();
+  return items.length ? `<div class="grid">${items.map(card).join('')}</div>` : '<p class="empty">Geen activiteiten gevonden.</p>';
+}
+
+function renderCal() {
+  const m = state.month; const y = m.getFullYear(), mo = m.getMonth();
+  const first = new Date(y, mo, 1); const start = new Date(first); start.setDate(1 - ((first.getDay() + 6) % 7));
+  const items = filtered();
+  const label = first.toLocaleDateString('nl-BE', { month: 'long', year: 'numeric' });
+  let html = `<div class="cal-head"><button type="button" data-nav="-1" aria-label="Vorige maand">‹</button><h3>${label}</h3><button type="button" data-nav="1" aria-label="Volgende maand">›</button></div><div class="cal">`;
+  html += ['ma','di','wo','do','vr','za','zo'].map(x => `<div class="dow">${x}</div>`).join('');
+  for (let i = 0; i < 42; i++) {
+    const day = new Date(start); day.setDate(start.getDate() + i);
+    const out = day.getMonth() !== mo;
+    if (i >= 35 && out) break;
+    const evs = items.filter(a => d(a.date) <= day && endOf(a) >= day);
+    html += `<div class="day ${out ? 'out' : ''} ${+day === +today ? 'today' : ''}">${out ? '' : `<span class="num">${day.getDate()}</span>` + evs.map(a => `<button type="button" class="ev t-${cats(a)[0]}" data-id="${esc(a.id)}" title="${esc(a.name)}">${esc(a.name)}</button>`).join('')}</div>`;
+  }
+  return html + '</div>';
+}
+
+function render() {
+  renderFilters();
+  document.getElementById('view').innerHTML = state.view === 'list' ? renderList() : renderCal();
+  document.getElementById('v-list').classList.toggle('on', state.view === 'list');
+  document.getElementById('v-cal').classList.toggle('on', state.view === 'cal');
+}
+
+document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; render(); });
+document.getElementById('past').addEventListener('change', e => { state.past = e.target.checked; render(); });
+document.getElementById('v-list').addEventListener('click', () => { state.view = 'list'; render(); });
+document.getElementById('v-cal').addEventListener('click', () => { state.view = 'cal'; render(); });
+document.getElementById('filters').addEventListener('click', e => { const b = e.target.closest('button[data-cat]'); if (b) { state.cat = b.dataset.cat; render(); } });
+document.getElementById('view').addEventListener('click', e => {
+  const nav = e.target.closest('button[data-nav]');
+  if (nav) { state.month = new Date(state.month.getFullYear(), state.month.getMonth() + Number(nav.dataset.nav), 1); render(); return; }
+  const ev = e.target.closest('button[data-id]');
+  if (ev) { const a = state.all.find(x => x.id === ev.dataset.id); document.getElementById('dlg-body').innerHTML = '<button type="button" class="close" aria-label="Sluiten">✕</button>' + card(a).replace(/^<article class="card">|<\/article>$/g, ''); document.getElementById('dlg').showModal(); }
+});
+document.getElementById('dlg').addEventListener('click', e => { if (e.target.closest('.close') || e.target.id === 'dlg') e.currentTarget.close(); });
+
+state.month = new Date(today.getFullYear(), today.getMonth(), 1);
+fetch('activities.json', { cache: 'no-cache' })
+  .then(r => r.json())
+  .then(list => {
+    state.all = list.filter(a => a && a.name && a.date && !a.hidden)
+      .sort((a, b) => (a.date + (a.time || '')).localeCompare(b.date + (b.time || '')));
+    renderUpcoming(); render();
+  })
+  .catch(() => { document.getElementById('view').innerHTML = '<p class="empty">De agenda kon niet geladen worden.</p>'; });
+</script>
+</body>
+</html>

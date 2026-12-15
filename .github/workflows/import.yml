@@ -1,0 +1,57 @@
+name: Eenmalig importeren uit oude ChatGPT-agenda
+
+# Handmatig starten via Actions > "Eenmalig importeren..." > Run workflow.
+# Haalt alle activiteiten op uit de oude agenda en schrijft ze naar activities.json.
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "Adres van de oude agenda-data"
+        default: "https://tc-eleven-clubagenda.leanotter4.chatgpt.site/activities"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ophalen en omzetten
+        env:
+          SOURCE: ${{ inputs.source }}
+        run: |
+          curl -fsSL "$SOURCE" -o raw.json
+          python - <<'PY'
+          import json
+          keep = ["id", "name", "date", "endDate", "time", "categories", "location", "audience", "description", "contact", "link"]
+          allowed = {"Tennis", "Padel", "Events", "Jeugd", "Andere"}
+          raw = json.load(open("raw.json", encoding="utf-8"))
+          out = []
+          for a in raw:
+              cats = a.get("categories") or ([a["category"]] if a.get("category") else [])
+              cats = [c if c in allowed else "Andere" for c in cats] or ["Andere"]
+              item = {k: a.get(k, "") for k in keep}
+              item["categories"] = cats
+              item["endDate"] = a.get("endDate") or a.get("date")
+              out.append(item)
+          out.sort(key=lambda x: (x["date"], x.get("time") or "", x["name"]))
+          with open("activities.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+          print(f"{len(out)} activiteiten geimporteerd")
+          PY
+          rm raw.json
+          python scripts/validate.py
+      - name: Opslaan
+        run: |
+          git config user.name "clubagenda-import"
+          git config user.email "actions@users.noreply.github.com"
+          git add activities.json
+          git diff --cached --quiet || git commit -m "Import activiteiten uit oude ChatGPT-agenda"
+          git push
