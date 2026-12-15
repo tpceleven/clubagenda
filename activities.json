@@ -1,11 +1,1896 @@
 [
   {
-    "id": "voorbeeld-1",
-    "name": "Voorbeeldactiviteit (wordt vervangen bij de import)",
-    "date": "2027-01-01",
-    "endDate": "2027-01-01",
+    "id": "816d5d84-b0d5-4c39-8a12-f8932ffb8920",
+    "name": "Vrijwilligersfeest",
+    "date": "2026-12-04",
+    "endDate": "2026-12-04",
+    "time": "19:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9800 Deinze",
+    "audience": "Vrijwilligers",
+    "description": "Vrijwilligersfeest",
+    "contact": "Sophie",
+    "link": ""
+  },
+  {
+    "id": "00dc3e7f-cf6f-4245-a3ff-6beca94da037",
+    "name": "Kerstontmoeting",
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "time": "14:00",
+    "categories": [
+      "Tennis",
+      "Padel",
+      "Events",
+      "Jeugd"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "Iedereen",
+    "description": "Matchen padel en tennis, kerstspel voor de jeugd, afterparty in après ski tent",
+    "contact": "Sophie.ally@tceleven.be",
+    "link": "https://www.tennisenpadelvlaanderen.be/evenement-item?eventId=117966&clubId=2432"
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d00",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-01-04",
+    "endDate": "2027-01-04",
     "time": "",
-    "categories": ["Andere"],
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "5a9f5e9e-3044-448e-94c1-6092baaa1485",
+    "name": "Meet and Play Jeugd",
+    "date": "2027-01-08",
+    "endDate": "2027-01-08",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "Tennis en Padel",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "e7447be4-d387-4372-963b-75a386fe0796",
+    "name": "Meet and Play Padel",
+    "date": "2027-01-08",
+    "endDate": "2027-01-09",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "Padel",
+    "description": "",
+    "contact": "Angelique.legrand@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d01",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-01-11",
+    "endDate": "2027-01-11",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d02",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-01-18",
+    "endDate": "2027-01-18",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "59f9bdf9-d212-4505-96c7-06a009f19e52",
+    "name": "Nieuwjaarsfeest",
+    "date": "2027-01-23",
+    "endDate": "2027-01-23",
+    "time": "18:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9800 Deinze",
+    "audience": "Alle leden en sympathisanten.",
+    "description": "Van harte welkom. We klinken op 2027.",
+    "contact": "Sophie.ally@tceleven.be",
+    "link": "https://www.tennisenpadelvlaanderen.be/evenement-item?eventId=117967&clubId=2432"
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d03",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-01-25",
+    "endDate": "2027-01-25",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "1823571e-9100-4ece-810b-fa4d76db8d64",
+    "name": "Afterwork Casino",
+    "date": "2027-01-29",
+    "endDate": "2027-01-29",
+    "time": "18:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9800 Deinze",
+    "audience": "Iedereen",
+    "description": "Afterwork",
+    "contact": "Peter.gillis@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d04",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-02-01",
+    "endDate": "2027-02-01",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "4f6df351-d10d-4cbd-8324-86d1e065c929",
+    "name": "Meet and Play Jeugd",
+    "date": "2027-02-05",
+    "endDate": "2027-02-05",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "Tennis en Padel",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "e81c819d-1734-4cb6-afdf-88a02b24c50e",
+    "name": "Afterwork Valentijn",
+    "date": "2027-02-05",
+    "endDate": "2027-02-05",
+    "time": "18:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "Iedereen",
+    "description": "Afterwork Valentijn",
+    "contact": "Veerle.roose@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "50869502-e57d-49de-8cf9-1532b18e1f01",
+    "name": "Meet and Play padel",
+    "date": "2027-02-05",
+    "endDate": "2027-02-06",
+    "time": "18:00",
+    "categories": [
+      "Padel"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "Veerle.roose@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d05",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-02-08",
+    "endDate": "2027-02-08",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d06",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-02-15",
+    "endDate": "2027-02-15",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "5c6693a4-412f-4d10-806c-116e38a21956",
+    "name": "Interclub Padel",
+    "date": "2027-02-19",
+    "endDate": "2027-02-21",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d07",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-02-22",
+    "endDate": "2027-02-22",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "3483ef09-3bf0-4c89-a10c-2669d81fdcff",
+    "name": "Tornooi Padel",
+    "date": "2027-02-26",
+    "endDate": "2027-02-28",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "321c5089-1e71-4cb2-89e1-e7d8e97c52a2",
+    "name": "Gastkoks",
+    "date": "2027-02-27",
+    "endDate": "2027-02-27",
+    "time": "19:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "Verdere info volgt.",
+    "contact": "Sophie.ally@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d08",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-03-01",
+    "endDate": "2027-03-01",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "5b918cfd-21fc-4359-8335-6c85523f31b7",
+    "name": "Meet and Play Jeugd",
+    "date": "2027-03-05",
+    "endDate": "2027-03-05",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "Tennis en Padel",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "b03bdc3f-7bac-4ec8-87ae-29ec40d2f639",
+    "name": "Meet and Play Padel",
+    "date": "2027-03-05",
+    "endDate": "2027-03-06",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d09",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-03-08",
+    "endDate": "2027-03-08",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "f5baca07-4c68-4a60-a8e7-660c2ff0da24",
+    "name": "Interclub Padel",
+    "date": "2027-03-12",
+    "endDate": "2027-03-14",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d0a",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-03-15",
+    "endDate": "2027-03-15",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "0dd9635c-5c40-444e-ac4b-5ab8b80299e2",
+    "name": "Interclub Padel",
+    "date": "2027-03-19",
+    "endDate": "2027-03-21",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d0b",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-03-22",
+    "endDate": "2027-03-22",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "3a3d1e7c-5c47-4c65-a0f6-bdce17bf533b",
+    "name": "Tornooi Padel",
+    "date": "2027-03-26",
+    "endDate": "2027-03-28",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d0c",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-03-29",
+    "endDate": "2027-03-29",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "304cb495-b525-4465-8ae1-7993b378f557",
+    "name": "Familiedag Paaseierenraap en Generatietornooi",
+    "date": "2027-03-29",
+    "endDate": "2027-03-29",
+    "time": "11:00",
+    "categories": [
+      "Tennis",
+      "Padel",
+      "Events",
+      "Jeugd"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "Iedereen",
+    "description": "Verdere info volgt",
+    "contact": "Angelique.legrand@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "0625bcf5-a259-4f8a-a99c-04fa82e956d1",
+    "name": "Meet and Play Jeugd",
+    "date": "2027-04-02",
+    "endDate": "2027-04-02",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "Tennis en Padel",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "3825c6b6-daea-4821-b418-940d1dbcc78f",
+    "name": "Meet and Play Padel",
+    "date": "2027-04-02",
+    "endDate": "2027-04-03",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d0d",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-04-05",
+    "endDate": "2027-04-05",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "00ae7978-224e-44e1-8ac0-869f6a0c8edf",
+    "name": "Interclub Padel",
+    "date": "2027-04-09",
+    "endDate": "2027-04-11",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d0e",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-04-12",
+    "endDate": "2027-04-12",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "e987f845-f847-4949-a8b2-e186036e83fe",
+    "name": "Interclub Padel",
+    "date": "2027-04-16",
+    "endDate": "2027-04-18",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "bf9bb900-a1a2-49d4-98a8-94094814f4a2",
+    "name": "Interclub Tennis",
+    "date": "2027-04-16",
+    "endDate": "2027-04-18",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d0f",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-04-19",
+    "endDate": "2027-04-19",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "d9e342f1-581b-47ed-85d7-97cda407079e",
+    "name": "Interclub Padel",
+    "date": "2027-04-23",
+    "endDate": "2027-04-25",
+    "time": "",
+    "categories": [
+      "Andere"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "9c4ff150-d966-4bdf-a033-af853b3113d3",
+    "name": "Interclub Tennis",
+    "date": "2027-04-23",
+    "endDate": "2027-04-25",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d10",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-04-26",
+    "endDate": "2027-04-26",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "4ade13c3-c776-43b5-9519-c37889d9e64a",
+    "name": "Interclub Tennis",
+    "date": "2027-04-30",
+    "endDate": "2027-05-02",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "9c28787f-9235-4b23-89e5-1b356c208cfb",
+    "name": "Tornooi padel",
+    "date": "2027-04-30",
+    "endDate": "2027-05-02",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "4e3a5c2f-84a1-4c8a-aac2-020f20a5e5f3",
+    "name": "Interclub Jeugd",
+    "date": "2027-05-01",
+    "endDate": "2027-05-01",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "58d16126-a94f-49a2-9239-e5690e6da744",
+    "name": "Lentelunch",
+    "date": "2027-05-01",
+    "endDate": "2027-05-01",
+    "time": "11:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "Iedereen",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d11",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-05-03",
+    "endDate": "2027-05-03",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "c99a2e40-a199-4888-9508-2daa4fbc8aa9",
+    "name": "Dubbelavond  Special DJ",
+    "date": "2027-05-05",
+    "endDate": "2027-05-05",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "8d0879b2-164f-4e8b-9ddf-be71f213e333",
+    "name": "Meet and Play Padel",
+    "date": "2027-05-05",
+    "endDate": "2027-05-05",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "8d700ce5-8959-49d1-9b68-753e258db16d",
+    "name": "Afterwork Special DJ en Spaghetti",
+    "date": "2027-05-05",
+    "endDate": "2027-05-05",
+    "time": "18:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "Iedereen",
+    "description": "",
+    "contact": "Angelique.legrand@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "d3d4f71b-2aa1-4cb2-ac00-a12138b286b7",
+    "name": "Interclub Tennis",
+    "date": "2027-05-07",
+    "endDate": "2027-05-09",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "d957013b-d4f4-4bc6-95f8-680e85cc7026",
+    "name": "Interclub Jeugd",
+    "date": "2027-05-08",
+    "endDate": "2027-05-08",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d12",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-05-10",
+    "endDate": "2027-05-10",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "1b61738c-0d35-4cca-9179-156181706890",
+    "name": "Interclub Tennis",
+    "date": "2027-05-14",
+    "endDate": "2027-05-16",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "87996a30-67aa-4ee2-862a-53a780137bc1",
+    "name": "Interclub Jeugd",
+    "date": "2027-05-15",
+    "endDate": "2027-05-15",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d13",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-05-17",
+    "endDate": "2027-05-17",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "8e546eea-8799-491b-a5e1-1d6bb1717bc5",
+    "name": "Interclub Tennis",
+    "date": "2027-05-21",
+    "endDate": "2027-05-23",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "64c229c5-61c8-4e96-8fc1-ec2f0c6931dd",
+    "name": "Interclub Jeugd",
+    "date": "2027-05-22",
+    "endDate": "2027-05-22",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d14",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-05-24",
+    "endDate": "2027-05-24",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "62e9248a-9d32-4879-93d5-5b4439e540e2",
+    "name": "Interclub Tennis",
+    "date": "2027-05-28",
+    "endDate": "2027-05-30",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d15",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-05-31",
+    "endDate": "2027-05-31",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d16",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-06-07",
+    "endDate": "2027-06-07",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "292cbf12-a08b-413b-b5f8-0669968ad97c",
+    "name": "Dubbeltornooi tennis",
+    "date": "2027-06-09",
+    "endDate": "2027-06-20",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d17",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-06-14",
+    "endDate": "2027-06-14",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "1a9e62b4-8dc9-48d0-975f-cd6652ac1340",
+    "name": "Tornooi Padel",
+    "date": "2027-06-15",
+    "endDate": "2027-06-20",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "ebc4ae07-dbe9-472e-9fd8-76583b23ea69",
+    "name": "Happy Hippie",
+    "date": "2027-06-19",
+    "endDate": "2027-06-19",
+    "time": "18:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "Iedereen",
+    "description": "",
+    "contact": "Sophie.ally@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "8779d0d2-d029-40b2-a62a-f7f3acf885f3",
+    "name": "Finale Tennis-en padeltornooi Receptie",
+    "date": "2027-06-20",
+    "endDate": "2027-06-20",
+    "time": "17:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d18",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-06-21",
+    "endDate": "2027-06-21",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "3405d35e-2bcb-44bc-9cca-6ef0a687cf08",
+    "name": "Meet and Play Jeugd",
+    "date": "2027-06-25",
+    "endDate": "2027-06-25",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "Tennis en Padel",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "671c39fd-beef-40fc-8a36-677218363ff1",
+    "name": "Meet and Play Padel",
+    "date": "2027-06-25",
+    "endDate": "2027-06-26",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "70f1f9e8-28d3-4a45-8c0b-cb65d2c4e054",
+    "name": "eleveN Games",
+    "date": "2027-06-27",
+    "endDate": "2027-06-27",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "bdaea63f-2027-4180-aea4-36ffc334ae13",
+    "name": "eleveN Games",
+    "date": "2027-06-27",
+    "endDate": "2027-06-27",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "Jeugd",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d19",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-06-28",
+    "endDate": "2027-06-28",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d1a",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-07-05",
+    "endDate": "2027-07-05",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "0bf438b6-5c99-4481-b440-8d829b2fec14",
+    "name": "Tornooi Padel",
+    "date": "2027-07-06",
+    "endDate": "2027-07-11",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d1b",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-07-12",
+    "endDate": "2027-07-12",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d1c",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-07-19",
+    "endDate": "2027-07-19",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d1d",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-07-26",
+    "endDate": "2027-07-26",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d1e",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-08-02",
+    "endDate": "2027-08-02",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "0c3ccdc6-c72b-45e5-8735-52b7e27aab20",
+    "name": "Vriendschappelijke ontmoeting",
+    "date": "2027-08-07",
+    "endDate": "2027-08-07",
+    "time": "",
+    "categories": [
+      "Events"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "BBQ info volgt",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "e4c99991-73c2-4771-8fca-19c704dd7cf2",
+    "name": "Vriendschappelijke ontmoeting Tennis en Padel",
+    "date": "2027-08-07",
+    "endDate": "2027-08-07",
+    "time": "",
+    "categories": [
+      "Tennis",
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d1f",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-08-09",
+    "endDate": "2027-08-09",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d20",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-08-16",
+    "endDate": "2027-08-16",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "b2ad432e-7dea-4974-aaea-274702c7682c",
+    "name": "Tornooi Padel",
+    "date": "2027-08-20",
+    "endDate": "2027-08-22",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d21",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-08-23",
+    "endDate": "2027-08-23",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "e1c29d36-a226-442d-9d57-47f5c099d4ef",
+    "name": "Meet and Play Jeugd",
+    "date": "2027-08-27",
+    "endDate": "2027-08-27",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "Tennis en Padel",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "2b6402a7-1325-4fac-a68b-2a26e15c2ae9",
+    "name": "Meet and Play Padel",
+    "date": "2027-08-27",
+    "endDate": "2027-08-28",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "92a08d1b-76b7-40ba-aaa9-7773524632c4",
+    "name": "Dubbel en Enkeltornooi Tennis",
+    "date": "2027-08-30",
+    "endDate": "2027-09-12",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d22",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-08-30",
+    "endDate": "2027-08-30",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "dddc8c7d-8bc6-4165-aeef-9c10804ebee6",
+    "name": "Interclub Padel",
+    "date": "2027-09-03",
+    "endDate": "2027-09-05",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d23",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-09-06",
+    "endDate": "2027-09-06",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "beb045e3-f80b-48cf-8dcb-6a5392988468",
+    "name": "Tornooi Padel",
+    "date": "2027-09-07",
+    "endDate": "2027-09-12",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "f37cfaa1-7704-445a-9582-49c9eaa4fcaf",
+    "name": "Clubtornooi",
+    "date": "2027-09-13",
+    "endDate": "2027-09-26",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d24",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-09-13",
+    "endDate": "2027-09-13",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "b1d3c1f8-1acd-491c-9c50-efa4649dc71c",
+    "name": "Interclub Padel",
+    "date": "2027-09-17",
+    "endDate": "2027-09-19",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d25",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-09-20",
+    "endDate": "2027-09-20",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "2e82d925-a928-4c09-873a-9a32dbac8f12",
+    "name": "Interclub Padel",
+    "date": "2027-09-24",
+    "endDate": "2027-09-26",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d26",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-09-27",
+    "endDate": "2027-09-27",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "f9715746-c029-4624-9ac3-3180bc79f2d4",
+    "name": "Het feestcomité kookt!",
+    "date": "2027-10-02",
+    "endDate": "2027-10-02",
+    "time": "",
+    "categories": [
+      "Events"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d27",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-10-04",
+    "endDate": "2027-10-04",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "ef76e7e9-33ff-48a0-a701-938f042c59d9",
+    "name": "Sponsoravond",
+    "date": "2027-10-07",
+    "endDate": "2027-10-07",
+    "time": "",
+    "categories": [
+      "Events"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "d2f5cdc9-b508-424f-8d55-3bd1e891aaa6",
+    "name": "Interclub Padel",
+    "date": "2027-10-08",
+    "endDate": "2027-10-10",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d28",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-10-11",
+    "endDate": "2027-10-11",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "34e71ff1-5a55-43d1-bc8a-fa5da3cd2e52",
+    "name": "Interclub Padel",
+    "date": "2027-10-15",
+    "endDate": "2027-10-17",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d29",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-10-18",
+    "endDate": "2027-10-18",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "9958b511-91ac-4081-8ea5-ad60c3c6cbdb",
+    "name": "Tornooi Padel",
+    "date": "2027-10-22",
+    "endDate": "2027-10-24",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d2a",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-10-25",
+    "endDate": "2027-10-25",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "a2c4fd97-cbb0-4dce-a9a4-5ceb3d862445",
+    "name": "Afterwork Halloween",
+    "date": "2027-10-31",
+    "endDate": "2027-10-31",
+    "time": "",
+    "categories": [
+      "Events"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "2636abbf-4295-4e80-b6c8-6e0b4c3cd1ee",
+    "name": "Meet and Play Padel Halloween",
+    "date": "2027-10-31",
+    "endDate": "2027-10-31",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d2b",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-11-01",
+    "endDate": "2027-11-01",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "4b4f3d9f-56f4-414e-975a-4ae5f08e257f",
+    "name": "Eindronde padel",
+    "date": "2027-11-05",
+    "endDate": "2027-11-07",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d2c",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-11-08",
+    "endDate": "2027-11-08",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "d861fa70-cd0b-4eca-ac17-abe028830528",
+    "name": "Eindronde padel",
+    "date": "2027-11-12",
+    "endDate": "2027-11-14",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d2d",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-11-15",
+    "endDate": "2027-11-15",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "c270840c-2c5b-4afc-880f-dcdcfca37296",
+    "name": "Eindronde padel",
+    "date": "2027-11-19",
+    "endDate": "2027-11-21",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "a5265495-ebb3-42d7-b1f7-34b1070b2916",
+    "name": "Gastkoks",
+    "date": "2027-11-20",
+    "endDate": "2027-11-20",
+    "time": "",
+    "categories": [
+      "Events"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d2e",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-11-22",
+    "endDate": "2027-11-22",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "9a442a4c-abdb-4d2d-ba4d-893c56986056",
+    "name": "Eindronde padel",
+    "date": "2027-11-26",
+    "endDate": "2027-11-28",
+    "time": "",
+    "categories": [
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d2f",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-11-29",
+    "endDate": "2027-11-29",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "cd496f74-a2ea-4e79-9d33-6bee66056f5a",
+    "name": "Vrijwilligersfeest",
+    "date": "2027-12-03",
+    "endDate": "2027-12-03",
+    "time": "",
+    "categories": [
+      "Events"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d30",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-12-06",
+    "endDate": "2027-12-06",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d31",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-12-13",
+    "endDate": "2027-12-13",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "5826be90-088d-4bd6-969a-79c35a67002a",
+    "name": "Kerstontmoeting",
+    "date": "2027-12-18",
+    "endDate": "2027-12-18",
+    "time": "",
+    "categories": [
+      "Events"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "f8325912-12c8-419c-b86a-f05131c41a60",
+    "name": "Kerstontmoeting",
+    "date": "2027-12-18",
+    "endDate": "2027-12-18",
+    "time": "",
+    "categories": [
+      "Tennis",
+      "Padel"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d32",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-12-20",
+    "endDate": "2027-12-20",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d33",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-12-27",
+    "endDate": "2027-12-27",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
     "location": "Oever 3, 9850 Deinze",
     "audience": "",
     "description": "",
