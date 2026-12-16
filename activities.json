@@ -597,7 +597,7 @@
     "endDate": "2027-04-25",
     "time": "",
     "categories": [
-      "Andere"
+      "Padel"
     ],
     "location": "",
     "audience": "",
@@ -1048,21 +1048,6 @@
     "time": "",
     "categories": [
       "Padel"
-    ],
-    "location": "",
-    "audience": "",
-    "description": "",
-    "contact": "",
-    "link": ""
-  },
-  {
-    "id": "70f1f9e8-28d3-4a45-8c0b-cb65d2c4e054",
-    "name": "eleveN Games",
-    "date": "2027-06-27",
-    "endDate": "2027-06-27",
-    "time": "",
-    "categories": [
-      "Jeugd"
     ],
     "location": "",
     "audience": "",
@@ -1837,21 +1822,6 @@
     "link": ""
   },
   {
-    "id": "5826be90-088d-4bd6-969a-79c35a67002a",
-    "name": "Kerstontmoeting",
-    "date": "2027-12-18",
-    "endDate": "2027-12-18",
-    "time": "",
-    "categories": [
-      "Events"
-    ],
-    "location": "",
-    "audience": "",
-    "description": "",
-    "contact": "",
-    "link": ""
-  },
-  {
     "id": "f8325912-12c8-419c-b86a-f05131c41a60",
     "name": "Kerstontmoeting",
     "date": "2027-12-18",
@@ -1859,7 +1829,8 @@
     "time": "",
     "categories": [
       "Tennis",
-      "Padel"
+      "Padel",
+      "Events"
     ],
     "location": "",
     "audience": "",
