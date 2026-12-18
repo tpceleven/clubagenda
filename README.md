@@ -9,6 +9,14 @@ De activiteitenkalender van TC eleveN, online op **https://agenda.tceleven.be** 
 - Een fout in het bestand (verkeerde datum, ontbrekende naam, ...) gaat **niet** online: de controle houdt ze tegen en toont wat er mis is.
 - Elke wijziging is terug te vinden (wie, wanneer, wat) en kan ongedaan gemaakt worden.
 
+## Beheerpagina (aanbevolen)
+
+**https://agenda.tceleven.be/beheer/** — formulier om activiteiten toe te voegen (ook herhalend: wekelijks, tweewekelijks, maandelijks), aan te passen, te kopiëren, te verbergen, te verwijderen en te exporteren (Excel of afdrukken).
+
+- Aanmelden met een persoonlijke **beheersleutel** (GitHub fine-grained token): resource owner `tpceleven`, enkel repository `clubagenda`, permissie *Contents: Read and write*, vervaldatum max. 1 jaar.
+- De sleutel blijft enkel in de browser van de beheerder. *Afmelden* wist hem van het toestel. Intrekken kan in GitHub (Settings → Developer settings → Personal access tokens) of door de organisatie-eigenaar.
+- Elke opslag is een commit op `main` met de naam van de beheerder; de controle en publicatie lopen zoals hieronder.
+
 ## Een activiteit toevoegen of wijzigen
 
 **Via ChatGPT (of een andere AI met toegang tot deze repository):** vraag bv. *"Voeg in activities.json een activiteit toe: Afterwork op 5 maart 2027 om 18:00, categorie Events, contact sophie.ally@tceleven.be."*

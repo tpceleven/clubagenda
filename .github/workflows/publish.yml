@@ -39,6 +39,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html activities.json CNAME _site/
+          cp -r beheer _site/beheer
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
