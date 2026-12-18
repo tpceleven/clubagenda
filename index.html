@@ -62,6 +62,19 @@
     .cal .day { min-height: 60px; }
     .cal .ev { font-size: 0; height: 6px; padding: 0; }
   }
+  .cal-actions { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 13px; }
+  .cal-actions button { padding: 4px 10px; font-size: 13px; }
+  .cal-actions label { display: flex; gap: 4px; align-items: center; color: var(--muted); cursor: pointer; }
+  .card.sel { border-color: var(--navy-2); box-shadow: 0 0 0 2px #22365f33; }
+  .subscribe { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 0 0 14px; }
+  .subscribe summary { cursor: pointer; font-weight: 700; }
+  .subscribe p { margin: 8px 0; font-size: 14px; }
+  .subscribe .links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .subscribe .links a { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; text-decoration: none; font-weight: 600; font-size: 14px; }
+  #selbar { position: fixed; left: 50%; transform: translateX(-50%); bottom: 16px; background: var(--navy); color: #fff; border-radius: 12px; padding: 10px 14px; display: flex; gap: 10px; align-items: center; box-shadow: 0 6px 24px #0004; z-index: 10; max-width: calc(100% - 24px); flex-wrap: wrap; }
+  #selbar[hidden] { display: none; }
+  #selbar button { padding: 6px 12px; }
+  #selbar .light { background: transparent; color: #fff; border-color: #ffffff66; }
 </style>
 </head>
 <body>
@@ -81,6 +94,18 @@
 
   <section aria-labelledby="list-h">
     <div class="list-head"><h2 id="list-h">Activiteiten</h2></div>
+    <details class="subscribe">
+      <summary>📅 Clubagenda in je eigen agenda</summary>
+      <p><strong>Abonneren</strong> (blijft automatisch up-to-date): klik op een link hieronder (Outlook, Apple, iPhone). <em>Google Agenda:</em> kies op de computer <em>Andere agenda's → Via URL</em> en plak <code>https://agenda.tceleven.be/agenda.ics</code> (of <code>agenda-tennis.ics</code>, <code>-padel</code>, <code>-events</code>, <code>-jeugd</code>).</p>
+      <div class="links">
+        <a href="webcal://agenda.tceleven.be/agenda.ics">Alles</a>
+        <a href="webcal://agenda.tceleven.be/agenda-tennis.ics">Tennis</a>
+        <a href="webcal://agenda.tceleven.be/agenda-padel.ics">Padel</a>
+        <a href="webcal://agenda.tceleven.be/agenda-events.ics">Events</a>
+        <a href="webcal://agenda.tceleven.be/agenda-jeugd.ics">Jeugd</a>
+      </div>
+      <p><strong>Enkele activiteiten:</strong> klik bij een activiteit op <em>In mijn agenda</em>, of vink er meerdere aan via <em>Selecteer</em>.</p>
+    </details>
     <div class="controls">
       <input type="search" id="q" placeholder="Zoek een activiteit…" aria-label="Zoek een activiteit">
       <button id="v-list" class="on" type="button">Lijst</button>
@@ -96,7 +121,11 @@
 
 <footer class="wrap">TC eleveN · Oever 3, 9850 Deinze · <a href="https://tceleven.be">tceleven.be</a> · <a href="beheer/" rel="nofollow">Beheer</a></footer>
 
+<div id="selbar" hidden><span id="sel-n"></span><button type="button" id="sel-ics">📅 In mijn agenda zetten</button><button type="button" id="sel-clear" class="light">Wis selectie</button></div>
+
+<script src="ics.js"></script>
 <script>
+const selected = new Set();
 const CATS = ['Tennis', 'Padel', 'Events', 'Jeugd', 'Andere'];
 const state = { all: [], q: '', cat: 'Alles', past: false, view: 'list', month: null };
 const today = new Date(); today.setHours(0,0,0,0);
@@ -119,7 +148,7 @@ function when(a) {
 function card(a) {
   const where = [a.location, a.audience].filter(Boolean).map(esc).join(' · ');
   const contact = a.contact ? (isMail(a.contact) ? `<a href="mailto:${esc(a.contact)}">${esc(a.contact)}</a>` : esc(a.contact)) : '';
-  return `<article class="card">
+  return `<article class="card${selected.has(a.id) ? ' sel' : ''}">
     <div class="tags">${cats(a).map(c => `<span class="tag t-${c}">${c}</span>`).join('')}</div>
     <h3>${esc(a.name)}</h3>
     <p class="meta">${when(a)}</p>
@@ -127,6 +156,11 @@ function card(a) {
     ${a.description ? `<p class="desc">${esc(a.description)}</p>` : ''}
     ${contact ? `<p class="meta">Contact · ${contact}</p>` : ''}
     ${isUrl(a.link) ? `<p class="meta"><a href="${esc(a.link)}" target="_blank" rel="noopener">Meer informatie</a></p>` : ''}
+    <div class="cal-actions">
+      <button type="button" data-ics="${esc(a.id)}">📅 In mijn agenda</button>
+      <a href="${esc(ICS.googleUrl(a))}" target="_blank" rel="noopener">Google Agenda</a>
+      <label><input type="checkbox" data-sel="${esc(a.id)}" ${selected.has(a.id) ? 'checked' : ''}> Selecteer</label>
+    </div>
   </article>`;
 }
 
@@ -191,6 +225,35 @@ document.getElementById('view').addEventListener('click', e => {
   if (ev) { const a = state.all.find(x => x.id === ev.dataset.id); document.getElementById('dlg-body').innerHTML = '<button type="button" class="close" aria-label="Sluiten">✕</button>' + card(a).replace(/^<article class="card">|<\/article>$/g, ''); document.getElementById('dlg').showModal(); }
 });
 document.getElementById('dlg').addEventListener('click', e => { if (e.target.closest('.close') || e.target.id === 'dlg') e.currentTarget.close(); });
+
+function downloadIcs(list, name) {
+  const link = document.createElement('a');
+  link.href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ICS.calendar(list));
+  link.download = name; document.body.append(link); link.click(); link.remove();
+}
+const slugName = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+function updateSelbar() {
+  document.getElementById('selbar').hidden = !selected.size;
+  document.getElementById('sel-n').textContent = selected.size + (selected.size === 1 ? ' activiteit geselecteerd' : ' activiteiten geselecteerd');
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-ics]');
+  if (!b) return;
+  const a = state.all.find(x => x.id === b.dataset.ics);
+  if (a) downloadIcs([a], `tceleven-${slugName(a.name)}-${a.date}.ics`);
+});
+document.addEventListener('change', e => {
+  const c = e.target.closest('input[data-sel]');
+  if (!c) return;
+  if (c.checked) selected.add(c.dataset.sel); else selected.delete(c.dataset.sel);
+  document.querySelectorAll(`input[data-sel="${CSS.escape(c.dataset.sel)}"]`).forEach(x => { x.checked = c.checked; x.closest('.card')?.classList.toggle('sel', c.checked); });
+  updateSelbar();
+});
+document.getElementById('sel-ics').addEventListener('click', () => {
+  const list = state.all.filter(a => selected.has(a.id));
+  if (list.length) downloadIcs(list, `tceleven-activiteiten-${list.length}.ics`);
+});
+document.getElementById('sel-clear').addEventListener('click', () => { selected.clear(); updateSelbar(); renderUpcoming(); render(); });
 
 state.month = new Date(today.getFullYear(), today.getMonth(), 1);
 fetch('activities.json', { cache: 'no-cache' })

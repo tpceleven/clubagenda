@@ -40,6 +40,8 @@ jobs:
           mkdir _site
           cp index.html activities.json CNAME _site/
           cp -r beheer _site/beheer
+          cp ics.js _site/
+          node scripts/make_feeds.js _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
