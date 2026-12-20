@@ -39,7 +39,12 @@ async function gh(path, opts = {}) {
     headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opts.body ? { 'Content-Type': 'application/json' } : {}) }
   });
   if (r.status === 401) throw Object.assign(new Error('Je beheersleutel is ongeldig of verlopen. Meld je opnieuw aan.'), { auth: true });
-  if (r.status === 403 || r.status === 404) throw Object.assign(new Error('Je beheersleutel heeft geen schrijfrechten op de clubagenda. Vraag de beheerder om hulp.'), { auth: true });
+  if (r.status === 403 || r.status === 404) {
+    const writing = opts.method && opts.method !== 'GET';
+    throw Object.assign(new Error(writing
+      ? 'Opslaan geweigerd: je beheersleutel mist de rechten "Contents: Read and write" op tpceleven/clubagenda. Pas je sleutel aan op github.com/settings/personal-access-tokens (Edit → Repository permissions → Contents → Read and write). De beheerder moet de wijziging daarna goedkeuren.'
+      : 'Je beheersleutel heeft geen toegang tot de clubagenda (tpceleven/clubagenda). Vraag de beheerder om hulp.'), { auth: !writing });
+  }
   if (r.status === 409 || r.status === 422) throw Object.assign(new Error('conflict'), { conflict: true });
   if (!r.ok) throw new Error(`GitHub gaf een fout (${r.status}). Probeer later opnieuw.`);
   return r.json();
