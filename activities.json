@@ -116,7 +116,7 @@
     "categories": [
       "Events"
     ],
-    "location": "Oever 3, 9800 Deinze",
+    "location": "Oever 3, 9850 Deinze",
     "audience": "Alle leden en sympathisanten.",
     "description": "Van harte welkom. We klinken op 2027.",
     "contact": "Sophie.ally@tceleven.be",
@@ -168,21 +168,6 @@
     "link": ""
   },
   {
-    "id": "4f6df351-d10d-4cbd-8324-86d1e065c929",
-    "name": "Meet and Play Jeugd",
-    "date": "2027-02-05",
-    "endDate": "2027-02-05",
-    "time": "",
-    "categories": [
-      "Jeugd"
-    ],
-    "location": "",
-    "audience": "",
-    "description": "Tennis en Padel",
-    "contact": "",
-    "link": ""
-  },
-  {
     "id": "e81c819d-1734-4cb6-afdf-88a02b24c50e",
     "name": "Afterwork Valentijn",
     "date": "2027-02-05",
@@ -210,6 +195,21 @@
     "audience": "",
     "description": "",
     "contact": "Veerle.roose@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "4f6df351-d10d-4cbd-8324-86d1e065c929",
+    "name": "Meet and Play Jeugd",
+    "date": "2027-02-05",
+    "endDate": "2027-02-05",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "Tennis en Padel",
+    "contact": "",
     "link": ""
   },
   {
@@ -438,21 +438,6 @@
     "link": ""
   },
   {
-    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d0c",
-    "name": "Dubbelavond Tennis",
-    "date": "2027-03-29",
-    "endDate": "2027-03-29",
-    "time": "",
-    "categories": [
-      "Tennis"
-    ],
-    "location": "Oever 3, 9850 Deinze",
-    "audience": "",
-    "description": "",
-    "contact": "",
-    "link": ""
-  },
-  {
     "id": "304cb495-b525-4465-8ae1-7993b378f557",
     "name": "Familiedag Paaseierenraap en Generatietornooi",
     "date": "2027-03-29",
@@ -468,6 +453,21 @@
     "audience": "Iedereen",
     "description": "Verdere info volgt",
     "contact": "Angelique.legrand@tceleven.be",
+    "link": ""
+  },
+  {
+    "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d0c",
+    "name": "Dubbelavond Tennis",
+    "date": "2027-03-29",
+    "endDate": "2027-03-29",
+    "time": "",
+    "categories": [
+      "Tennis"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "",
+    "description": "",
+    "contact": "",
     "link": ""
   },
   {
@@ -666,21 +666,6 @@
     "link": ""
   },
   {
-    "id": "4e3a5c2f-84a1-4c8a-aac2-020f20a5e5f3",
-    "name": "Interclub Jeugd",
-    "date": "2027-05-01",
-    "endDate": "2027-05-01",
-    "time": "",
-    "categories": [
-      "Jeugd"
-    ],
-    "location": "",
-    "audience": "",
-    "description": "",
-    "contact": "",
-    "link": ""
-  },
-  {
     "id": "58d16126-a94f-49a2-9239-e5690e6da744",
     "name": "Lentelunch",
     "date": "2027-05-01",
@@ -691,6 +676,21 @@
     ],
     "location": "Oever 3, 9850 Deinze",
     "audience": "Iedereen",
+    "description": "",
+    "contact": "",
+    "link": ""
+  },
+  {
+    "id": "4e3a5c2f-84a1-4c8a-aac2-020f20a5e5f3",
+    "name": "Interclub Jeugd",
+    "date": "2027-05-01",
+    "endDate": "2027-05-01",
+    "time": "",
+    "categories": [
+      "Jeugd"
+    ],
+    "location": "",
+    "audience": "",
     "description": "",
     "contact": "",
     "link": ""
@@ -708,6 +708,21 @@
     "audience": "",
     "description": "",
     "contact": "",
+    "link": ""
+  },
+  {
+    "id": "8d700ce5-8959-49d1-9b68-753e258db16d",
+    "name": "Afterwork Special DJ en Spaghetti",
+    "date": "2027-05-05",
+    "endDate": "2027-05-05",
+    "time": "18:00",
+    "categories": [
+      "Events"
+    ],
+    "location": "Oever 3, 9850 Deinze",
+    "audience": "Iedereen",
+    "description": "",
+    "contact": "Angelique.legrand@tceleven.be",
     "link": ""
   },
   {
@@ -738,21 +753,6 @@
     "audience": "",
     "description": "",
     "contact": "",
-    "link": ""
-  },
-  {
-    "id": "8d700ce5-8959-49d1-9b68-753e258db16d",
-    "name": "Afterwork Special DJ en Spaghetti",
-    "date": "2027-05-05",
-    "endDate": "2027-05-05",
-    "time": "18:00",
-    "categories": [
-      "Events"
-    ],
-    "location": "Oever 3, 9850 Deinze",
-    "audience": "Iedereen",
-    "description": "",
-    "contact": "Angelique.legrand@tceleven.be",
     "link": ""
   },
   {
