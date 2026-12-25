@@ -1808,6 +1808,23 @@
     "link": ""
   },
   {
+    "id": "f8325912-12c8-419c-b86a-f05131c41a60",
+    "name": "Kerstontmoeting",
+    "date": "2027-12-11",
+    "endDate": "2027-12-11",
+    "time": "",
+    "categories": [
+      "Tennis",
+      "Padel",
+      "Events"
+    ],
+    "location": "",
+    "audience": "",
+    "description": "",
+    "contact": "events@tceleven.be",
+    "link": ""
+  },
+  {
     "id": "7b26ce1c-7cfa-4e01-98ae-3a7ce18c6d31",
     "name": "Dubbelavond Tennis",
     "date": "2027-12-13",
@@ -1820,23 +1837,6 @@
     "audience": "",
     "description": "",
     "contact": "tennis@tceleven.be",
-    "link": ""
-  },
-  {
-    "id": "f8325912-12c8-419c-b86a-f05131c41a60",
-    "name": "Kerstontmoeting",
-    "date": "2027-12-18",
-    "endDate": "2027-12-18",
-    "time": "",
-    "categories": [
-      "Tennis",
-      "Padel",
-      "Events"
-    ],
-    "location": "",
-    "audience": "",
-    "description": "",
-    "contact": "events@tceleven.be",
     "link": ""
   },
   {
